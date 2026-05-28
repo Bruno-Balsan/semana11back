@@ -1,0 +1,14 @@
+função renderizarTelaDePagamento() {
+
+    mostrar "Resumo do pedido"
+
+    se habilitarCupomDesconto for verdadeiro então
+        mostrar "Campo Cupom de Desconto"
+    fim se
+
+    se habilitarPagamentoPix for verdadeiro então
+        mostrar "Botão Pagar com PIX"
+    senão
+        mostrar "Botão Pagar com Cartão"
+    fim se
+}
